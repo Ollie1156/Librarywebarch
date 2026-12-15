@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+target/
+dist/
+.angular/
+
+# Local config / secrets
+config/
+.env
+
+# IDE
+.idea/
+.vscode/
