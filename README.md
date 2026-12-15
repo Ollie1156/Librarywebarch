@@ -1,3 +1,25 @@
+## Getting started
+
+### Prerequisites
+- Node.js
+- Docker Desktop
+
+### 1. Start the database
+```bash
+docker compose up -d
+```
+
+### 2. Start the backend
+```bash
+cd backend
+cp .env.example .env
+npm install
+npm run start:dev
+```
+The API runs on http://localhost:3000
+
+
+
 # My Library
 
 A web application to manage a personal book collection: add books, track your reading status, and see reading statistics.
