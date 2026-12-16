@@ -1,8 +1,0 @@
-export enum Genre {
-    NOVEL = 'NOVEL',
-    FANTASY = 'FANTASY',
-    SCIENCE_FICTION = 'SCIENCE_FICTION',
-    THRILLER = 'THRILLER',
-    BIOGRAPHY = 'BIOGRAPHY',
-    OTHER = 'OTHER',
-}
